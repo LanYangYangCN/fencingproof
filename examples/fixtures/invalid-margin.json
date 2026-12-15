@@ -1,0 +1,8 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "bad-margin",
+  "lease": {
+    "ttlMs": 30000,
+    "renewMarginMs": 30000
+  }
+}

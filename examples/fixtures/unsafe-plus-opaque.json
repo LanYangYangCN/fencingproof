@@ -1,0 +1,10 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "unsafe-plus-opaque",
+  "service": {
+    "acquire": "nonexclusive"
+  },
+  "resource": {
+    "fencingCheck": "opaque"
+  }
+}

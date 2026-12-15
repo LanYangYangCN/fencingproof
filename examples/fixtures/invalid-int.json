@@ -1,0 +1,7 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "bad-int",
+  "lease": {
+    "ttlMs": 1.5
+  }
+}

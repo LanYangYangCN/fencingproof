@@ -1,0 +1,16 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "multi-unsafe",
+  "service": {
+    "acquire": "nonexclusive"
+  },
+  "holder": {
+    "renewal": "none",
+    "tokenPresentation": "acquire-only"
+  },
+  "lease": {
+    "ttlMs": 30000,
+    "workMs": 40000,
+    "renewMarginMs": 5000
+  }
+}

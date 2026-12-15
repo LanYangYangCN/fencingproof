@@ -1,0 +1,9 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "sound-long-work-renew",
+  "lease": {
+    "ttlMs": 30000,
+    "workMs": 60000,
+    "renewMarginMs": 5000
+  }
+}

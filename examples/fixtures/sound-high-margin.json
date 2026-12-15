@@ -1,0 +1,12 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "sound-high-margin",
+  "lease": {
+    "ttlMs": 30000,
+    "workMs": 60000,
+    "renewMarginMs": 5000
+  },
+  "clock": {
+    "skewMs": 4000
+  }
+}

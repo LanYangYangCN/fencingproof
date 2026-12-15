@@ -1,0 +1,12 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "fp108-renew-margin-below-skew",
+  "lease": {
+    "ttlMs": 30000,
+    "workMs": 40000,
+    "renewMarginMs": 5000
+  },
+  "clock": {
+    "skewMs": 6000
+  }
+}

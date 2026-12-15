@@ -1,0 +1,12 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "fp106-lease-too-short",
+  "holder": {
+    "renewal": "none"
+  },
+  "lease": {
+    "ttlMs": 30000,
+    "workMs": 40000,
+    "renewMarginMs": 5000
+  }
+}

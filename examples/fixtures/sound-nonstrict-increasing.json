@@ -1,0 +1,7 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "sound-nonstrict-increasing",
+  "resource": {
+    "fencingCheck": "nonstrict"
+  }
+}

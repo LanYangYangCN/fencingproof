@@ -1,0 +1,5 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "bad-top",
+  "lock": {}
+}

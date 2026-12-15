@@ -1,0 +1,7 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "bad-range",
+  "lease": {
+    "workMs": 0
+  }
+}

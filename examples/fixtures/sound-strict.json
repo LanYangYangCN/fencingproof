@@ -1,0 +1,24 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "sound-strict",
+  "service": {
+    "acquire": "exclusive",
+    "renewAfterExpiry": "reject",
+    "tokenMode": "strictly-increasing"
+  },
+  "holder": {
+    "renewal": "before-expiry",
+    "tokenPresentation": "every-write"
+  },
+  "resource": {
+    "fencingCheck": "strict"
+  },
+  "lease": {
+    "ttlMs": 30000,
+    "workMs": 10000,
+    "renewMarginMs": 5000
+  },
+  "clock": {
+    "skewMs": 0
+  }
+}

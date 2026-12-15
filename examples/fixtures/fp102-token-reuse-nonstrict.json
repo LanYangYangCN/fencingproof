@@ -1,0 +1,10 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "fp102-token-reuse-nonstrict",
+  "service": {
+    "tokenMode": "reused"
+  },
+  "resource": {
+    "fencingCheck": "nonstrict"
+  }
+}

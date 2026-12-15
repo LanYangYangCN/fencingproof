@@ -1,0 +1,7 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "bad-enum",
+  "service": {
+    "acquire": "sometimes"
+  }
+}

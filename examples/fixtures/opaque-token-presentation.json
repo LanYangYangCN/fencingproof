@@ -1,0 +1,7 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "opaque-token-presentation",
+  "holder": {
+    "tokenPresentation": "opaque"
+  }
+}

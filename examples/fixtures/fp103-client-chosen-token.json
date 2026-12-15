@@ -1,0 +1,7 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "fp103-client-chosen-token",
+  "service": {
+    "tokenMode": "client-chosen"
+  }
+}

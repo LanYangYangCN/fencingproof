@@ -1,0 +1,12 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "sound-short-work-no-renew",
+  "holder": {
+    "renewal": "none"
+  },
+  "lease": {
+    "ttlMs": 30000,
+    "workMs": 20000,
+    "renewMarginMs": 5000
+  }
+}

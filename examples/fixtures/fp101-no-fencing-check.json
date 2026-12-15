@@ -1,0 +1,7 @@
+{
+  "schema": "fencingproof.policy.v1",
+  "name": "fp101-no-fencing-check",
+  "resource": {
+    "fencingCheck": "none"
+  }
+}
